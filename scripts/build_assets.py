@@ -48,30 +48,28 @@ FONTS = {
     "script": ("HerrVonMuellerhoff.ttf", GF + "herrvonmuellerhoff/HerrVonMuellerhoff-Regular.ttf"),
 }
 
-# Black, white and a soft butter yellow, kept quiet so nothing shouts.
-# Buttons use the same paper as the cards; the yellow appears only as a
-# highlighter, the short rule and the icon dot on the main buttons.
-# Dark cards use GitHub's own dark surface (#161b22) so they sit flush on
-# the page instead of floating as a separate black slab.
+# Neutral black, white and soft grey with only a faint warm tint, so nothing
+# reads as yellow. The accent is a pale grey highlighter and icon dot.
+# Dark cards use GitHub's own dark surface (#161b22) so they sit flush.
 #   line   - the portrait, signature and small rules
 #   pencil - the piano, drawn lighter so the person stands out
 #   mark   - highlighter behind accent words; mark_fg is the text on it
 #   note2  - second colour for the floating notes
 LIGHT = dict(
     name="light",
-    card="#faf7ec", card_edge="#e8e1cd", staff="#ede6d2",
-    ink="#1b1b1a", soft="#45433d", muted="#7a766b",
-    line="#1b1b1a", pencil="#aaa494", mark="#f8f0c8", mark_fg="#1b1b1a", note2="#9a937f",
-    btn="#faf7ec", btn_edge="#e2dac4", btn_fg="#1b1b1a", btn_sub="#7a766b", btn_icon="#1b1b1a",
-    dot="#f8f0c8", dot_icon="#1b1b1a",
+    card="#f8f7f5", card_edge="#e3e1dc", staff="#ebe9e5",
+    ink="#1b1b1a", soft="#45443f", muted="#7a7873",
+    line="#1b1b1a", pencil="#a8a6a0", mark="#e6e3dd", mark_fg="#1b1b1a", note2="#8f8d87",
+    btn="#f8f7f5", btn_edge="#dfddd7", btn_fg="#1b1b1a", btn_sub="#7a7873", btn_icon="#1b1b1a",
+    dot="#e9e7e2", dot_icon="#1b1b1a",
 )
 DARK = dict(
     name="dark",
     card="#161b22", card_edge="#30363d", staff="#21262d",
-    ink="#ecebe5", soft="#b9b8b0", muted="#8b8d91",
-    line="#e9e7df", pencil="#5f646c", mark="#58513a", mark_fg="#f8f0d0", note2="#ebdfb0",
-    btn="#161b22", btn_edge="#30363d", btn_fg="#ecebe5", btn_sub="#8b8d91", btn_icon="#ebdfb0",
-    dot="#48432f", dot_icon="#f8f0d0",
+    ink="#ecebe8", soft="#b9b8b4", muted="#8b8d91",
+    line="#e9e8e4", pencil="#5f646c", mark="#353a42", mark_fg="#f2f1ee", note2="#b4b7bd",
+    btn="#161b22", btn_edge="#30363d", btn_fg="#ecebe8", btn_sub="#8b8d91", btn_icon="#d6d7da",
+    dot="#2b3038", dot_icon="#f2f1ee",
 )
 
 
