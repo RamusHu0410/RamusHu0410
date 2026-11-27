@@ -1,3 +1,4 @@
+[![Hanzo Intern '26](https://hanzo.ai/badges/hanzo-intern-26.svg)](https://hanzo.ai)
 <div align="center">
 
 <a href="https://ramushu.vercel.app/"><picture>
