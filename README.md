@@ -3,6 +3,8 @@
   <img src="https://hanzo.ai/badges/hanzo-intern-26-light.svg" alt="Hanzo Intern '26">
 </picture>
 
+[![Hanzo Hacksgiving 2026](./hanzo-hacksgiving-badge.svg)](https://hanzo.ai)
+
 <div align="center">
 
 <a href="https://ramushu.vercel.app/"><picture>
