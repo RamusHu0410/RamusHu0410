@@ -35,3 +35,8 @@
   <img src="assets/btn-instagram.svg" height="56" alt="Instagram @ramushu0410"></picture></a>
 
 </div>
+
+
+Badge wall:
+
+[![Hanzo Hacksgiving 2026](https://raw.githubusercontent.com/hanzoai/.github/main/badges/hacksgiving-2026.svg)](https://hanzo.ai)
